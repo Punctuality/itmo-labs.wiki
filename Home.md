@@ -1,9 +1,9 @@
 ## Welcome to the itmo-labs wiki!
 
-![seUtochka](https://se.ifmo.ru/image/company_logo?img_id=10734&t=1555377718885)
+![seUtochka](https://pbs.twimg.com/profile_images/895631670505820160/hlnx1eUX_400x400.jpg)
 
 #### Structure:
 
-* [**Tasks**](se.ifmo.ru)
+* [**Tasks**](https://se.ifmo.ru)
 
 * [**Report**](uploads/report.pdf)
